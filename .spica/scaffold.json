@@ -1,0 +1,79 @@
+{
+  "commands": {
+    "test": "make test",
+    "test-packages": "make test-packages"
+  },
+  "deployable": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "890cbf62228572c5a88dabb2e65779c8446a7bd6eab486f7c5c30cb797e9c2bf"
+    },
+    {
+      "path": ".spica-workflow.json",
+      "sha256": "f10683b48aaab9d16faae4c1071e214d9d34391d536a6e47fcab3b14189009cf"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "26d1e347c8075f110b475c4e742c470ef1553cbfc29dbc5e3b44ca517eed0a74"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "d054913d76d9c01263e83d418d0ab6584f599c2d116a567cb4171a77dac4698b"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e5c023f1b2b484731cd28f6de467956d0f440f5f3c48d67f798ab448f3890b5e"
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "c7fa27b33d8c91daa01e4f97e5cf52e8e9304cb0147788da20692bf3037a75c6"
+    },
+    {
+      "path": "docs/fixtures.md",
+      "sha256": "14fc05b9d183d2a02224f0b591a6a4d3fd4f6a7bce3ae060b05c3b84b379ed08"
+    },
+    {
+      "path": "docs/packages.md",
+      "sha256": "55150a9f2f58970c25617d5490527ba0c10a166f41e87724b5f3dab1347df5fc"
+    },
+    {
+      "path": "fixtures/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "package.json",
+      "sha256": "7c72a7c532c4a14ba0a185d89f3f30f5f1394d13f2796f0df58c73751b8860d4"
+    },
+    {
+      "path": "packages/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "0fb360452b0231d114d0b0ad6cc76bb48fe528382f55827cf93739bf64ec79e1"
+    },
+    {
+      "path": "scripts/check_packages.py",
+      "sha256": "f4201227fd22a6dd6f90fb869d25834489d71092bb178f0e198254f507add5f5"
+    },
+    {
+      "path": "scripts/test-packages.sh",
+      "sha256": "41f8b505a3374fa124d50e6da9e976da29492e9df89a486af2d40bbf5cb499c1"
+    }
+  ],
+  "generator": "spicadev scaffold product",
+  "platform_origin": null,
+  "platform_sha": null,
+  "platform_version": "2.0.0",
+  "profile": "monorepo-toolkit",
+  "profile_version": "1.0.0",
+  "project": {
+    "domain": "apps.spicanet.net",
+    "name": "SpicaApps",
+    "repository": "spicanetdev/spicaapps",
+    "slug": "spicaapps"
+  },
+  "schema_version": 1,
+  "template_revision": "2026-12-05.1"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "spicaapps-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "test": "pnpm -r --if-present test",
+    "build": "pnpm -r --if-present build"
+  },
+  "packageManager": "pnpm@12.9.1"
+}

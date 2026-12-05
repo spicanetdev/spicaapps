@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "project_id": "00000000-0000-4000-8000-000000000003",
+  "surface_id": "00000000-0000-4000-8000-000000000004",
+  "channel": "telegram_mini_app",
+  "template": "directory",
+  "api_schema_revision": "fixture-v1",
+  "required_capabilities": [
+    "entities.read"
+  ],
+  "locales": [
+    "en",
+    "id"
+  ],
+  "auth_mode": "telegram_verified_session",
+  "monetization": {
+    "mode": "disabled"
+  },
+  "release": {
+    "approval_required": true,
+    "environment": "sandbox"
+  },
+  "note": "Fixture only; no real endpoint, bot or secret."
+}

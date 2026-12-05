@@ -1,0 +1,11 @@
+name: spicaapps_sdk
+description: SpicaApps surface contracts for Dart and Flutter apps (proposed schema v1).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.33.0

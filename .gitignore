@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+wheelhouse/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+dist-test/
+*.tsbuildinfo
+.dart_tool/

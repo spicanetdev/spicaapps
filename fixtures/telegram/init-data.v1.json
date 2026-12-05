@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "note": "Synthetic fixture. The bot token below is fake and grants nothing.",
+  "algorithm": "Telegram Mini App initData: secret=HMAC_SHA256(key='WebAppData', msg=bot_token); hash=hex(HMAC_SHA256(key=secret, msg=data_check_string))",
+  "bot_token": "000000:TEST-ONLY-NOT-A-REAL-BOT",
+  "now": 1800000060,
+  "cases": [
+    {
+      "name": "valid",
+      "init_data": "auth_date=1800000000&query_id=AAF-fixture-0001&user=%7B%22id%22%3A1000001%2C%22first_name%22%3A%22Fixture%22%2C%22language_code%22%3A%22en%22%7D&hash=4dd5d92a3fea5a483567b05edbe3d4fa2f15082d62aff7ac8251b1cfec55ee1e",
+      "max_age_seconds": 3600,
+      "expect": {
+        "ok": true,
+        "user_id": 1000001,
+        "auth_date": 1800000000
+      }
+    },
+    {
+      "name": "tampered_field",
+      "init_data": "auth_date=1800000000&query_id=AAF-fixture-9999&user=%7B%22id%22%3A1000001%2C%22first_name%22%3A%22Fixture%22%2C%22language_code%22%3A%22en%22%7D&hash=4dd5d92a3fea5a483567b05edbe3d4fa2f15082d62aff7ac8251b1cfec55ee1e",
+      "max_age_seconds": 3600,
+      "expect": {
+        "ok": false,
+        "reason": "bad_hash"
+      }
+    },
+    {
+      "name": "expired",
+      "init_data": "auth_date=1800000000&query_id=AAF-fixture-0001&user=%7B%22id%22%3A1000001%2C%22first_name%22%3A%22Fixture%22%2C%22language_code%22%3A%22en%22%7D&hash=4dd5d92a3fea5a483567b05edbe3d4fa2f15082d62aff7ac8251b1cfec55ee1e",
+      "max_age_seconds": 30,
+      "expect": {
+        "ok": false,
+        "reason": "expired"
+      }
+    },
+    {
+      "name": "missing_hash",
+      "init_data": "auth_date=1800000000&query_id=AAF-fixture-0001",
+      "max_age_seconds": 3600,
+      "expect": {
+        "ok": false,
+        "reason": "missing_hash"
+      }
+    }
+  ]
+}

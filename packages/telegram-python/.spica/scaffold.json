@@ -1,0 +1,60 @@
+{
+  "commands": {
+    "build": "python3 -m pip wheel . --no-deps --wheel-dir wheelhouse",
+    "lint": "python3 -m ruff check src tests",
+    "test": "PYTHONPATH=src python3 -m unittest discover -s tests -t . -v"
+  },
+  "deployable": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "fa47ee084dc51d5026ecace0825a0990ca498d033dfa7a2b19c745775a4f1dce"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "03dc3a31e4669b0a255818c6dcf953b2d863ecfd2d1aaa4a72eed97bf1233be8"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "fc6871f73cdae1f4febc49a516b91941436bd46a1e9076606c3270d068a478ea"
+    },
+    {
+      "path": "README.md",
+      "sha256": "c8dbf61bf1d60946fea1afc1ad8adba2c799e1c76c4cdccc7149032d6f8a527c"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "6693db499d0c1579a52afc4638651279b744ed40972b6434e9a08481c9862b4c"
+    },
+    {
+      "path": "src/spicanet_telegram/__init__.py",
+      "sha256": "ba76670e4fe85def04efd97d30feb1acbde973fd30bf99b0822ecf7266a48ff1"
+    },
+    {
+      "path": "src/spicanet_telegram/py.typed",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_package.py",
+      "sha256": "90329c104de3061fbacf2b768e01dcdd21d151825c7c21c253df19c892e33fdd"
+    }
+  ],
+  "generator": "spicadev scaffold product",
+  "platform_origin": null,
+  "platform_sha": null,
+  "platform_version": "2.0.0",
+  "profile": "python-package",
+  "profile_version": "1.0.0",
+  "project": {
+    "domain": "apps.spicanet.net",
+    "name": "SpicaApps Telegram adapter for Python",
+    "repository": "spicanetdev/spicaapps",
+    "slug": "spicanet-telegram"
+  },
+  "schema_version": 1,
+  "template_revision": "2026-12-05.1"
+}

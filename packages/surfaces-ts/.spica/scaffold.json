@@ -1,0 +1,60 @@
+{
+  "commands": {
+    "build": "pnpm build",
+    "install": "pnpm install",
+    "test": "pnpm test"
+  },
+  "deployable": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "e4d1f4e506d502a6d6e122c8e788fcf0bc7acddfed181d5e73b493e1f0f4fa41"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "e3c2d143cec232585d3630ef1cc17d4f97330054e91657d3a311254aff96a041"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "79615f91b464a0f1a8a0af071a53a035728cb8190917d0dfc4426a3673a6faa4"
+    },
+    {
+      "path": "README.md",
+      "sha256": "341d59994a677c656bc315c8851942fb99a5c3adda2f849f78ef4ba38e370ac0"
+    },
+    {
+      "path": "package.json",
+      "sha256": "abcdc99236d611ad4ad693837a091ab4bf39f842b9a35e3374eba6e693d168f3"
+    },
+    {
+      "path": "src/index.ts",
+      "sha256": "30799c8a73622fdc776009913c1a65b11b71d247e04d8332974697299ca8950d"
+    },
+    {
+      "path": "test/index.test.ts",
+      "sha256": "9888b58f5d1e282dbc5c4a419e17f883864c21da1cea397f04dba72f19a6af35"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "5beeece60642415d9cb885a8a06f78debfd513674c6957237590b5d5a11b2e02"
+    },
+    {
+      "path": "tsconfig.test.json",
+      "sha256": "77cf5ad629fc5f458a7682468c6072f9b0fc81c9eade3f80baad40e47c490dd6"
+    }
+  ],
+  "generator": "spicadev scaffold product",
+  "platform_origin": null,
+  "platform_sha": null,
+  "platform_version": "2.0.0",
+  "profile": "typescript-package",
+  "profile_version": "1.0.0",
+  "project": {
+    "domain": "apps.spicanet.net",
+    "name": "SpicaApps surface contracts",
+    "repository": "spicanetdev/spicaapps",
+    "slug": "surfaces"
+  },
+  "schema_version": 1,
+  "template_revision": "2026-12-05.1"
+}

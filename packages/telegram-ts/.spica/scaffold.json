@@ -1,0 +1,60 @@
+{
+  "commands": {
+    "build": "pnpm build",
+    "install": "pnpm install",
+    "test": "pnpm test"
+  },
+  "deployable": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "e4d1f4e506d502a6d6e122c8e788fcf0bc7acddfed181d5e73b493e1f0f4fa41"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "695e3a25e874cddd7d17f3d87ef0937eea663be0209ce8add70e12df97f2d5e1"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "79615f91b464a0f1a8a0af071a53a035728cb8190917d0dfc4426a3673a6faa4"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e730ad7faf09ee0fd0e0e201f80548ce0feaf71578c370212915c65ec8fd9fb1"
+    },
+    {
+      "path": "package.json",
+      "sha256": "8e82ad1f3e6e4a1220441ee870cbd39c3bff52e6f2bcc835d423dd6677554ef0"
+    },
+    {
+      "path": "src/index.ts",
+      "sha256": "d4a8149a6c1960f6153e59254eff9ea35946fbcc5fc2680fd43004f3821fc1e9"
+    },
+    {
+      "path": "test/index.test.ts",
+      "sha256": "04440994ef4ca1d8e470aa7617aa521a57d058d1c6d768d3a17b9f9f8d6e935b"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "5beeece60642415d9cb885a8a06f78debfd513674c6957237590b5d5a11b2e02"
+    },
+    {
+      "path": "tsconfig.test.json",
+      "sha256": "77cf5ad629fc5f458a7682468c6072f9b0fc81c9eade3f80baad40e47c490dd6"
+    }
+  ],
+  "generator": "spicadev scaffold product",
+  "platform_origin": null,
+  "platform_sha": null,
+  "platform_version": "2.0.0",
+  "profile": "typescript-package",
+  "profile_version": "1.0.0",
+  "project": {
+    "domain": "apps.spicanet.net",
+    "name": "SpicaApps Telegram adapter",
+    "repository": "spicanetdev/spicaapps",
+    "slug": "telegram"
+  },
+  "schema_version": 1,
+  "template_revision": "2026-12-05.1"
+}
