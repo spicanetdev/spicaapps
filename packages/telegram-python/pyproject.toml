@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "SpicaApps Telegram adapter for Python Python package."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "Proprietary" }
+license = { text = "Apache-2.0" }
 classifiers = ["Private :: Do Not Upload"]
 dependencies = []
 
